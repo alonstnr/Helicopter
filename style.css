@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05060f;
+  font-family: "Courier New", Courier, monospace;
+  user-select: none;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 22px;
+  color: #aef3ff;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(120, 230, 255, 0.7);
+  pointer-events: none;
+}
+
+#lives {
+  color: #ff5d73;
+  text-shadow: 0 0 8px rgba(255, 93, 115, 0.8);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  color: #e8fbff;
+  text-align: center;
+  background: radial-gradient(ellipse at center, rgba(8, 12, 32, 0.55) 0%, rgba(3, 4, 12, 0.88) 100%);
+}
+
+.overlay h1 {
+  font-size: clamp(40px, 7vw, 84px);
+  letter-spacing: 8px;
+  line-height: 1.15;
+  color: #7ce8ff;
+  text-shadow: 0 0 18px rgba(80, 220, 255, 0.9), 0 0 50px rgba(80, 220, 255, 0.4);
+}
+
+.overlay .subtitle {
+  max-width: 560px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #b9cfe0;
+}
+
+.overlay .controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  color: #9fb8cc;
+}
+
+kbd {
+  display: inline-block;
+  padding: 2px 9px;
+  border: 1px solid #4a6a85;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  background: #101a2c;
+  color: #cfeeff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.blink {
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: #ffe066;
+  text-shadow: 0 0 10px rgba(255, 224, 102, 0.8);
+  animation: blink 1.2s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  to { visibility: hidden; }
+}
+
+.hidden {
+  display: none !important;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helicopter vs. Aliens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <span id="score">SCORE 0</span>
+    <span id="wave">WAVE 1</span>
+    <span id="lives">&#10084;&#10084;&#10084;</span>
+  </div>
+
+  <div id="start-screen" class="overlay">
+    <h1>HELICOPTER<br>vs. ALIENS</h1>
+    <p class="subtitle">Alien spaceships are invading. You and your chopper are the last line of defense.</p>
+    <div class="controls">
+      <p><kbd>W A S D</kbd> / <kbd>Arrows</kbd> &nbsp;Fly</p>
+      <p><kbd>Space</kbd> &nbsp;Shoot</p>
+      <p><kbd>M</kbd> &nbsp;Mute &nbsp;&nbsp; <kbd>P</kbd> &nbsp;Pause</p>
+    </div>
+    <p class="blink">Press ENTER to start</p>
+  </div>
+
+  <div id="gameover-screen" class="overlay hidden">
+    <h1>GAME OVER</h1>
+    <p id="final-score" class="subtitle">Final score: 0</p>
+    <p id="best-score" class="subtitle"></p>
+    <p class="blink">Press ENTER to fly again</p>
+  </div>
+
+  <div id="pause-screen" class="overlay hidden">
+    <h1>PAUSED</h1>
+    <p class="blink">Press P to resume</p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
